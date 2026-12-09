@@ -1,0 +1,15 @@
+{
+  "name": "concert-seat-booking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MERN concert seat booking: hold seats, pay, holds expire, no seat is ever sold twice",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "seed": "npm --prefix server run seed",
+    "dev": "concurrently -n api,web -c cyan,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "loadtest": "npm --prefix server run loadtest"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
